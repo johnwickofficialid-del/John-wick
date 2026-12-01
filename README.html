@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SN Zone</title>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Arial, sans-serif; background: #0b1020; color: white; text-align: center; }
+  header { padding: 60px 20px; background: linear-gradient(135deg, #ff6a00, #7b2ff7); }
+  h1 { font-size: 48px; margin: 0; }
+  nav { background: #151b33; padding: 14px; position: sticky; top: 0; }
+  nav a { color: white; margin: 0 10px; text-decoration: none; }
+  .card { background: #1b2342; margin: 20px auto; padding: 24px; width: 80%; max-width: 500px; border-radius: 18px; }
+  .icon { font-size: 60px; }
+  .btn { display: inline-block; background: #ff6a00; color: white; padding: 12px 24px; border: 0; border-radius: 30px; text-decoration: none; font-size: 16px; }
+  footer { padding: 20px; color: #aaa; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>SN Zone</h1>
+    <p>Play. Score. Learn.</p>
+    <button class="btn" onclick="alert('Welcome to SN Zone!')">Enter</button>
+  </header>
+
+  <nav>
+    <a href="#gaming">Gaming</a>
+    <a href="#sports">Sports</a>
+    <a href="#learn">Learning</a>
+  </nav>
+
+  <div class="card" id="gaming">
+    <div class="icon">🎮</div>
+    <h2>Gaming</h2>
+    <p>My favourite game is PUBG.</p>
+    <a class="btn" href="https://www.pubg.com">Visit PUBG</a>
+  </div>
+
+  <div class="card" id="sports">
+    <div class="icon">⚽</div>
+    <h2>Sports</h2>
+    <p>My favourite sport is football.</p>
+    <a class="btn" href="https://www.fifa.com">Visit FIFA</a>
+  </div>
+
+  <div class="card" id="learn">
+    <div class="icon">💻</div>
+    <h2>My Learning</h2>
+    <p>I am learning web design.</p>
+  </div>
+
+  <footer>Made by S N</footer>
+</body>
+</html>
